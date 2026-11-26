@@ -22,7 +22,7 @@ spec:
     spec:
       containers:
       - name: cat-bot
-        image: docin82/cat-bot:9a4c3914c21348b548e2b11e7d82dde3aef49c74
+        image: docin82/cat-bot:918c8a2f5df81045e9cc23b7a127eb13a13e7676
         imagePullPolicy: IfNotPresent
         env:
         - name: BOT_TOKEN
