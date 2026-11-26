@@ -17,7 +17,7 @@ spec:
     spec:
       containers:
       - name: echo-bot
-        image: docin82/echo-bot:e530c3f2c10732df9756e389eb10122691220ce8
+        image: docin82/echo-bot:e6ef06b3b02c7325b124d5f989945d4eaf8dfa21
         imagePullPolicy: IfNotPresent
         env:
         - name: BOT_TOKEN
