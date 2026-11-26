@@ -17,7 +17,7 @@ spec:
     spec:
       containers:
       - name: hello-bot
-        image: docin82/hello-bot:b9f0b12688674b97c5325119f888c7abf9866d2f
+        image: docin82/hello-bot:d08a7cedbbdcbf6c238d3633cc678a9b112af0fa
         imagePullPolicy: IfNotPresent
         env:
         - name: BOT_TOKEN
