@@ -22,7 +22,7 @@ spec:
     spec:
       containers:
       - name: random-bot
-        image: docin82/random-bot:93495a1f1b68b6bbf7dbda772783686422f6c746
+        image: docin82/random-bot:31da1160769f06457681bd093478d5341e0be308
         imagePullPolicy: IfNotPresent
         env:
         - name: BOT_TOKEN
