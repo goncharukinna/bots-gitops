@@ -17,7 +17,7 @@ spec:
     spec:
       containers:
       - name: keda-bot
-        image: docin82/keda-bot:1
+        image: docin82/keda-bot:8fca4a96dac072dd492f4fb0c4a8747c8f63574a
         imagePullPolicy: Always
         env:
         - name: BOT_TOKEN
