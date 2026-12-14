@@ -27,7 +27,6 @@ spec:
               key: BOT_TOKEN
         - name: RABBITMQ_URL
           value: "amqp://admin:admin123@rabbitmq.default.svc.cluster.local:5672/"
-        # --- Настройки подключения к PostgreSQL ---
         - name: DB_HOST
           value: "host.docker.internal"
         - name: DB_PORT
@@ -37,8 +36,7 @@ spec:
         - name: DB_USER
           value: "admin"
         - name: DB_PASSWORD
-          value: "mysecretpassword" # <--- ОБЯЗАТЕЛЬНО ЗАМЕНИТЕ НА РЕАЛЬНЫЙ ПАРОЛЬ
-        # ------------------------------------------
+          value: "mysecretpassword"     
         resources:
           requests:
             memory: "64Mi"
